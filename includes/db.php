@@ -68,7 +68,7 @@ function createUser($pdo, $data){
 }
 function createCustomerAccount($pdo, $id){
     $stmt = $pdo->prepare('INSERT INTO account(userId, accountType, points)VALUES(?,?,?)');
-    $stmt->execute([$id, 'Customer', 30000]);
+    $stmt->execute([$id, 'Customer', 1000]);
     $stmt->fetch();
     return (int)$pdo->lastInsertId();
 }

@@ -10,3 +10,13 @@ View Details | card-lists.php/card-details.php | GIFTCARD | selected a gift card
 Update Data | card-update.php/update-card.php | GIFTCARD | inputted valid inputs and the change was reflected on the card-list page
 
 Delete Card | card-delete.php | GIFTCARD | Card no longer appears in card-lists once selected and confirmed for deletion.
+
+Log in to System | login.php, authenticate.php | USER | users successfully log in with required accounts.
+
+Log out of system | logout.php | session | user returns to login and cannot open protected pages.
+
+Add new Customer | cust-add | USER, ACCOUNT | new customer created with hashed password.
+
+View customer profile and points | customer-profile.php | USER, ACCOUNT | Customer only sees their own information
+
+Redeem a Gift Card | redeem.php, process-redemption.php | ACCOUNT, GIFTCARD, REDEMPTION | successful redemption inserts record and reduces points.
