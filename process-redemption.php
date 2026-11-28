@@ -19,6 +19,8 @@ else {
     try{
         $newPoints = $userData['points'] - $card['points'];
         redeemCard(openDatabase(), $_POST['cardId'], $_POST['accountId'], $card['points'], $newPoints);
+        http_response_code(200);
+        exit("Card successfully redeemed");
     }catch(Throwable $e){
         exit;
     }

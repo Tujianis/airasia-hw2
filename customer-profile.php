@@ -7,7 +7,7 @@ require_once __DIR__.'/includes/authorization.php';
 
 $user = requireLogin(openDatabase());
 requireRole($user, array('Customer'));
-$userData = getCustomerAccountInfo(openDatabase(), $user['userId']);
+$userData = getCustomerAccountInfo(openDatabase(), $_SESSION['user_id']);
 ?>
 
 <main class="container py-4"><h1></h1>
